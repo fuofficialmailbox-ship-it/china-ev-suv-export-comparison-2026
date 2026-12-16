@@ -1,2 +1,3 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
+Sitemap: https://zamyu-ev-suv-comparison-2026.onrender.com/sitemap.xml
